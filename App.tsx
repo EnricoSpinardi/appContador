@@ -1,4 +1,4 @@
-//Enrico Albuquerque Spinardi 3ºDS
+//Enrico Spinardi 3ºDS
 
 import { useState } from 'react'; //useState é usado para gerenciar um estado que nesse caso chama "contador"
 import { StyleSheet, Text, View, TouchableOpacity, } from 'react-native';
